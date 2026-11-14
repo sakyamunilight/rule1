@@ -1,6 +1,17 @@
 # 代理补充列表
 # 域名后缀匹配
 
+# PT 网站
+# 馒头 M-Team
+DOMAIN-SUFFIX, m-team.cc
+DOMAIN-SUFFIX, m-team.io
+
+# 财神 Caishen
+DOMAIN-SUFFIX, cspt.top
+
+# PT Home（铂金家）
+DOMAIN-SUFFIX, pthome.net
+
 # TMDB 相关
 DOMAIN-SUFFIX,themoviedb.org
 DOMAIN-SUFFIX,tmdb.org
