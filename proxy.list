@@ -5,6 +5,8 @@ DOMAIN-SUFFIX,ipleak.net
 DOMAIN-SUFFIX,browserleaks.com
 DOMAIN-SUFFIX,ubuntu.com
 DOMAIN-SUFFIX,cloakbrowser.dev
+DOMAIN-SUFFIX,noaa-gfs-bdp-pds.s3.amazonaws.com
+DOMAIN-SUFFIX,madis-data.ncep.noaa.gov
 
 # 域名关键字匹配
 DOMAIN-KEYWORD,1e100
