@@ -1,0 +1,10 @@
+rules:
+  # 建议放在其他 Facebook/Meta 规则之前，确保优先匹配
+  - DOMAIN-SUFFIX,muse.ai,美国节点组
+  - DOMAIN-SUFFIX,meta.ai,美国节点组
+  - DOMAIN-SUFFIX,museai.com,美国节点组
+  - DOMAIN-SUFFIX,auth.meta.com,美国节点组
+  - DOMAIN-SUFFIX,meta.com,美国节点组
+  - DOMAIN-SUFFIX,facebook.com,美国节点组
+  - DOMAIN-SUFFIX,fbcdn.net,美国节点组
+  - DOMAIN,ep7.facebook.com,美国节点组
