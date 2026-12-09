@@ -1,5 +1,4 @@
-rules:
-  # 建议放在其他 Facebook/Meta 规则之前，确保优先匹配
+# 建议放在其他 Facebook/Meta 规则之前，确保优先匹配
   - DOMAIN-SUFFIX,muse.ai,美国节点组
   - DOMAIN-SUFFIX,meta.ai,美国节点组
   - DOMAIN-SUFFIX,museai.com,美国节点组
